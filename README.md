@@ -37,4 +37,8 @@ This controls real device. Get fresh user approval before sending messages, maki
 
 ## Setup photos
 
-`assets/usb-c-phone-connection.png` and `assets/usb-c-cable-ends.png` are sanitized public copies. They illustrate connection only; they do not prove cable data capability or ADB authorization.
+![USB-C Phone Connection](assets/usb-c-phone-connection.png)
+
+![USB-C Cable Ends](assets/usb-c-cable-ends.png)
+
+*Note: These photos illustrate physical cable connection. They do not prove cable data capability or ADB authorization.*
