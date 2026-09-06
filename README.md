@@ -37,8 +37,12 @@ This controls real device. Get fresh user approval before sending messages, maki
 
 ## Setup photos
 
+### 1. Host-to-Device Physical Connection
 ![USB-C Phone Connection](assets/usb-c-phone-connection.png)
+*A physical USB-C to USB-C connection between the host laptop and an unlocked Android device placed on the desk.*
 
+### 2. High-Quality Data Cable Ends
 ![USB-C Cable Ends](assets/usb-c-cable-ends.png)
+*Close-up view of the reinforced braided USB-C cable connectors (straight and right-angled connectors) required for reliable data transfer and ADB communication.*
 
-*Note: These photos illustrate physical cable connection. They do not prove cable data capability or ADB authorization.*
+> **Privacy & Verification Note:** These photos illustrate physical hardware setup only. The screen remains off/black during photography to ensure zero personal data, serial numbers, or notification leaks. Physical connection alone does not prove data transfer capability or ADB authorization; always run `android-harness --doctor` to verify your session.
