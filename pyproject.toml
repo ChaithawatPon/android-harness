@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "android-harness"
-version = "0.1.0"
+version = "0.2.0"
 description = "Control a connected Android phone through USB debugging and ADB."
 readme = "README.md"
 requires-python = ">=3.10"

@@ -35,6 +35,14 @@ PY
 
 This controls real device. Get fresh user approval before sending messages, making purchases, transferring money, or deleting data.
 
+## Tests
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+`tests/test_device_settings.py` is an example on-device suite against the stock Settings app (`com.android.settings`): open an app by package name, tap by text, OCR assert, screenshot. It skips when no authorized phone is attached.
+
 ## Setup photos
 
 ### 1. Host-to-Device Physical Connection
